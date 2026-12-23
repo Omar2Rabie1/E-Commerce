@@ -2,7 +2,7 @@
 
 A multi-language storefront built on the Next.js App Router: browse products by category and brand, add them to a cart, place orders and manage a profile behind authentication.
 
-<!-- Add the live demo link here after redeploying. Do not publish a dead URL. -->
+**Live demo:** https://e-commerce-silk-iota-81.vercel.app
 <!-- Add 1-2 screenshots here: docs/products.png, docs/cart.png -->
 
 ## Features
