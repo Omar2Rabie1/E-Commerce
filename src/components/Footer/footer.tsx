@@ -18,55 +18,6 @@ export default function Footer() {
                   <div className="flex flex-col sm:flex-row justify-center items-center gap-6 text-gray-500 dark:text-gray-400">
                      <div className="flex items-center gap-2">
                         <span className="w-2 h-2 bg-blue-600 dark:bg-cyan-400 rounded-full"></span>
-                        <span>Fayoum---Senoris</span>
-                     </div>
-                     <div className="flex items-center gap-2">
-                        <span className="w-2 h-2 bg-green-600 dark:bg-green-400 rounded-full"></span>
-                        <span>(+20) 01044804920</span>
-                     </div>
-                     <div className="flex items-center gap-2">
-                        <span className="w-2 h-2 bg-purple-600 dark:bg-indigo-400 rounded-full"></span>
-                        <span>or266630@gmail.com</span>
-                     </div>
-                  </div>
-               </div>
-
-               <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-                  {/* قسم المتجر */}
-                  <div>
-                     <h3 className="text-lg font-semibold mb-4 pb-2 text-blue-600 dark:text-cyan-400 border-b border-gray-300 dark:border-gray-700">
-                        SHOP
-                     </h3>
-                     <div className="mb-4">
-                        <h4 className="font-medium mb-3 text-blue-700 dark:text-cyan-300">Categories</h4>
-                        <ul className="space-y-2">
-                           {["Electronics", "Fashion", "Home & Garden", "Sports", "Beauty", "Toys"].map(
-                              (item, index) => (
-                                 <li
-                                    key={index}
-                                    className="text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-cyan-300 cursor-pointer transition-colors duration-200"
-                                 >
-                                    {item}
-                                 </li>
-
-export default function Footer() {
-   return (
-      <>
-         <footer className="bg-white dark:bg-gray-900 text-gray-600 dark:text-gray-300 py-12 px-4 md:px-8 border-t border-gray-200 dark:border-gray-700 transition-colors duration-300">
-            <div className="container mx-auto">
-               {/* العنوان والشعار */}
-               <div className="mb-8 text-center">
-                  <h2 className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-800 dark:from-blue-400 dark:via-cyan-300 dark:to-indigo-400 mb-3">
-                     My Shop
-                  </h2>
-                  <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed max-w-2xl mx-auto">
-                     Your one-stop destination for the latest technology, fashion, and
-                     lifestyle products. Quality guaranteed with fast shipping and
-                     excellent customer service.
-                  </p>
-                  <div className="flex flex-col sm:flex-row justify-center items-center gap-6 text-gray-500 dark:text-gray-400">
-                     <div className="flex items-center gap-2">
-                        <span className="w-2 h-2 bg-blue-600 dark:bg-cyan-400 rounded-full"></span>
                         <span>Fayoum - Senouris</span>
                      </div>
                      <div className="flex items-center gap-2">
@@ -224,4 +175,4 @@ export default function Footer() {
          </footer>
       </>
    );
-                           }
+}
